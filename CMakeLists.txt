@@ -366,9 +366,6 @@ set_target_properties(lib_gost_engine PROPERTIES
 target_link_libraries(lib_gost_engine PRIVATE gost_core gost_err)
 endif()
 
-# The GOST provider uses this
-add_subdirectory(libprov)
-
 # The GOST provider in module form
 add_library(gost_prov MODULE
   ${GOST_PROV_SOURCE_FILES} ${GOST_ENGINE_SOURCE_FILES}
